@@ -35,7 +35,7 @@
   function setOpen(btn, open) {
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     btn.firstChild.textContent = open ? '−' : '+';
-    btn.nextSibling.hidden = !open;
+    btn._kids.hidden = !open;
   }
   function renderList(nodes) {
     var ul = el('ul', 'children');
@@ -53,10 +53,14 @@
       return li;
     }
     if (n.type === 'folder' && n.children.length) {
+      var wrap = el('div', 'rowwrap');
       var btn = el('button', 'row'); btn.type = 'button';
       btn.appendChild(rowParts(n, '+'));
-      li.appendChild(btn);
+      wrap.appendChild(btn);
+      wrap.appendChild(link(n.id, 'open', document.createTextNode('↗')));
+      li.appendChild(wrap);
       var kids = renderList(n.children); kids.hidden = true;
+      btn._kids = kids;
       li.appendChild(kids);
       btn.setAttribute('aria-expanded', 'false');
       btn.addEventListener('click', function () { setOpen(btn, btn.getAttribute('aria-expanded') !== 'true'); });
@@ -97,7 +101,8 @@
     var back = el('a', 'btn', 'العودة للرئيسية'); back.href = '#/';
     var ex = el('button', 'btn', 'توسيع الكل – Expand All'); ex.type = 'button';
     var co = el('button', 'btn', 'طيّ الكل – Collapse All'); co.type = 'button';
-    bar.appendChild(back); bar.appendChild(el('span', 'sp')); bar.appendChild(ex); bar.appendChild(co);
+    var root = link('d' + d.num + '-root', 'btn', document.createTextNode('فتح المجلد في SharePoint ↗'));
+    bar.appendChild(back); bar.appendChild(root); bar.appendChild(el('span', 'sp')); bar.appendChild(ex); bar.appendChild(co);
     app.appendChild(bar);
     var tree = renderList(d.children); tree.className = 'tree';
     app.appendChild(tree);
