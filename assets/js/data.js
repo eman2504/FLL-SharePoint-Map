@@ -114,9 +114,23 @@ window.FLL_DATA={
        "children": []
       },
       {
+       "id": "d0-src-009",
+       "code": "",
+       "name": "FLL-SRC-009",
+       "type": "file",
+       "children": []
+      },
+      {
+       "id": "d0-src-010",
+       "code": "",
+       "name": "FLL-SRC-010",
+       "type": "file",
+       "children": []
+      },
+      {
        "id": "d0-src-register",
        "code": "",
-       "name": "Source Register Control",
+       "name": "سجل ضبط المصادر المرجعية – Sources Register Control",
        "type": "file",
        "children": [],
        "note": "سجل يوثّق المصادر الخارجية المستخدمة، وسبب الحاجة إليها، وبياناتها الببليوجرافية — Register of external sources, why each was needed, and bibliographic details."
@@ -422,6 +436,21 @@ window.FLL_DATA={
         }
        ],
        "type": "folder"
+      },
+      {
+       "id": "d0-research",
+       "code": "",
+       "name": "أبحاث توثيق مشروع تطوير المكتبة",
+       "type": "folder",
+       "children": [
+        {
+         "id": "d0-research-1",
+         "code": "",
+         "name": "بحث تمهيدي ماجستير - مخطط تطوير مكتبة كلية الحقوق – إيمان إبراهيم محمد",
+         "type": "file",
+         "children": []
+        }
+       ]
       }
      ],
      "type": "folder"
