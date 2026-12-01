@@ -43,3 +43,8 @@ header.top{border-bottom:2px solid var(--accent);margin-bottom:1.25rem;padding-b
 .bk a{font-size:.85rem;color:var(--accent-d);unicode-bidi:plaintext}
 .bk a:hover{text-decoration:none;background:var(--soft)}
 @media(max-width:600px){h1{font-size:1.3rem}.wrap{padding:1rem .75rem 2rem}.tree ul.children{margin-inline-start:.45rem;padding-inline-start:.55rem}}
+
+.rowwrap{display:flex;align-items:flex-start;gap:.25rem}
+.rowwrap .row{flex:1;min-width:0;width:auto}
+a.open{flex:none;margin-top:.25rem;padding:.1rem .5rem;border:1px solid var(--line);border-radius:4px;color:var(--accent-d);text-decoration:none;font-size:.85rem}
+a.open:hover,a.open:focus-visible{border-color:var(--accent);background:var(--soft)}
