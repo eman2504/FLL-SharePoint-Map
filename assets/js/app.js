@@ -71,6 +71,25 @@
     return li;
   }
 
+  // Calendar shortcut (URL lives in links.js under the key "calendar")
+  function calendarLink() {
+    var ns = 'http://www.w3.org/2000/svg';
+    var svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('width', '18'); svg.setAttribute('height', '18');
+    svg.setAttribute('aria-hidden', 'true');
+    ['M4 6h16v14H4z', 'M4 10h16', 'M8 3v5', 'M16 3v5', 'M8 14h2', 'M14 14h2', 'M8 17h2'].forEach(function (d) {
+      var p = document.createElementNS(ns, 'path');
+      p.setAttribute('d', d); p.setAttribute('fill', 'none'); p.setAttribute('stroke', 'currentColor');
+      p.setAttribute('stroke-width', '1.7'); p.setAttribute('stroke-linejoin', 'round'); p.setAttribute('stroke-linecap', 'round');
+      svg.appendChild(p);
+    });
+    var a = link('calendar', 'btn cal');
+    a.appendChild(svg);
+    a.appendChild(document.createTextNode(' تقويم مشروع تطوير مكتبة كلية الحقوق'));
+    a.title = 'تقويم المشروع – Project Calendar';
+    return a;
+  }
+
   function home() {
     document.title = 'خريطة وثائق مشروع تطوير مكتبة كلية الحقوق';
     app.textContent = '';
@@ -78,6 +97,7 @@
     h.appendChild(el('h1', '', 'خريطة وثائق مشروع تطوير مكتبة كلية الحقوق'));
     h.appendChild(el('p', 'sub', 'Faculty of Law Library – Project Documentation Map'));
     app.appendChild(h);
+    var hb = el('div', 'bar'); hb.appendChild(calendarLink()); app.appendChild(hb);
     app.appendChild(el('p', 'hint', 'اضغط على اسم الإدارة للانتقال إلى خريطتها التفصيلية.'));
     var ul = el('ul', 'cards');
     D.main.forEach(function (m) {
@@ -102,7 +122,7 @@
     var ex = el('button', 'btn', 'توسيع الكل – Expand All'); ex.type = 'button';
     var co = el('button', 'btn', 'طيّ الكل – Collapse All'); co.type = 'button';
     var root = link('d' + d.num + '-root', 'btn', document.createTextNode('فتح المجلد في SharePoint ↗'));
-    bar.appendChild(back); bar.appendChild(root); bar.appendChild(el('span', 'sp')); bar.appendChild(ex); bar.appendChild(co);
+    bar.appendChild(back); bar.appendChild(root); bar.appendChild(calendarLink()); bar.appendChild(el('span', 'sp')); bar.appendChild(ex); bar.appendChild(co);
     app.appendChild(bar);
     var tree = renderList(d.children); tree.className = 'tree';
     app.appendChild(tree);
