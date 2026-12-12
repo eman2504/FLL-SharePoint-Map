@@ -48,3 +48,6 @@ header.top{border-bottom:2px solid var(--accent);margin-bottom:1.25rem;padding-b
 .rowwrap .row{flex:1;min-width:0;width:auto}
 a.open{flex:none;margin-top:.25rem;padding:.1rem .5rem;border:1px solid var(--line);border-radius:4px;color:var(--accent-d);text-decoration:none;font-size:.85rem}
 a.open:hover,a.open:focus-visible{border-color:var(--accent);background:var(--soft)}
+
+.btn.cal{display:inline-flex;align-items:center;gap:.4rem;color:var(--accent-d);border-color:var(--accent)}
+.btn.cal svg{flex:none}
