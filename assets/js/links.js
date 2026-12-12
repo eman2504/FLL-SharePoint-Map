@@ -1,5 +1,6 @@
 /* Link table — edit only this file. Format: "node-id": "url",  (unlisted items stay "#") */
 window.FLL_LINKS = {
+  "calendar": "https://eman2504.github.io/FLL-Calendar/FLL-Calendar.html",
   "d0-root": "https://1drv.ms/f/c/d54283e6f888464a/IgARTsD9-Lu9SoPf06lTArLOAXyKLrdaagnMOnfMBEGAEwE?e=m67dRX",
   "d0-src": "https://onedrive.live.com/my?id=%2Fpersonal%2Fd54283e6f888464a%2FDocuments%2FFLL%2F0%2E%20%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA%20%2D%20Policies%2F0%2E%20%D8%A7%D9%84%D9%85%D8%B3%D9%88%D8%AF%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D8%B1%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%B9%D9%8A%D8%A9%20%2D%20Drafts%20and%20References&sortField=LinkFilename&isAscending=true&viewid=14490672%2D2b7d%2D4f3b%2Da74c%2D6c0b7701017d",
   "d1-root": "https://1drv.ms/f/c/d54283e6f888464a/IgCaXVP99YJZTqhys-7s9hYIAbWhNTFQADrzcm3BWkyIq_o?e=fOCULf",
